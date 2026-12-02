@@ -1,2 +1,1 @@
-# tapnost
-Clicker tapnost
+
