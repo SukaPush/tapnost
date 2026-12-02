@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">
+  <rect width="400" height="400" rx="40" fill="#2a2233"/>
+  <circle cx="200" cy="160" r="70" fill="#e53935"/>
+  <text x="200" y="188" font-size="80" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="bold">?</text>
+  <text x="200" y="300" font-size="30" text-anchor="middle" fill="#aaa" font-family="Arial">добавь мем</text>
+  <text x="200" y="340" font-size="22" text-anchor="middle" fill="#777" font-family="Arial">в папку images</text>
+</svg>

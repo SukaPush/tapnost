@@ -1,0 +1,43 @@
+-- Создание базы данных
+CREATE DATABASE IF NOT EXISTS tapnost CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE tapnost;
+
+-- Таблица скинов
+CREATE TABLE IF NOT EXISTS skins (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    image_file VARCHAR(100) NOT NULL,
+    price BIGINT NOT NULL,
+    description TEXT
+) ENGINE=InnoDB;
+
+-- Таблица улучшений
+CREATE TABLE IF NOT EXISTS upgrades (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    description TEXT,
+    price BIGINT NOT NULL,
+    click_multiplier INT DEFAULT 1,
+    auto_click INT DEFAULT 0
+) ENGINE=InnoDB;
+
+-- Начальные скины
+INSERT INTO skins (name, image_file, price, description) VALUES
+('Обычный', 'default.png', 0, 'Стандартный скин'),
+('Бурмалда', 'burmalda.png', 100, 'Бурмалда от Меллстроя'),
+('Чекушка', 'chekushka.png', 500, 'Чекушка в руках'),
+('Ам-ам-ам', 'am-am-am.png', 1500, 'Ам-ам-ам момент'),
+('Еще посидим...', 'eshe-posidim.png', 5000, 'Еще посидим...'),
+('Мега-Меллстройность', 'mega-mellstroinost.png', 15000, 'Мега сила Меллстроя'),
+('Котость', 'kotost.png', 50000, 'Котость Меллстроя'),
+('Я УЖЕ КРАСНЫЙ!', 'ya-uzhe-krasniy.png', 100000, 'Самый редкий скин!');
+
+-- Начальные улучшения
+INSERT INTO upgrades (name, description, price, click_multiplier, auto_click) VALUES
+('Двойной клик', 'Каждый клик дает x2', 50, 2, 0),
+('Тройной клик', 'Каждый клик дает x3', 200, 3, 0),
+('Авто-кликер', 'Автоматически +1 в секунду', 500, 1, 1),
+('Мега клик', 'Каждый клик дает x5', 2000, 5, 0),
+('Супер авто-кликер', 'Автоматически +5 в секунду', 10000, 1, 5),
+('Ультра клик', 'Каждый клик дает x10', 50000, 10, 0),
+('Божественный авто-кликер', 'Автоматически +20 в секунду', 100000, 1, 20);
